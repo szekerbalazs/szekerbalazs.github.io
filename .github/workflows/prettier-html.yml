@@ -3,6 +3,9 @@ name: Prettify gh-pages
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write # manual-only: commits formatted HTML to gh-pages
+
 jobs:
   format:
     runs-on: ubuntu-latest

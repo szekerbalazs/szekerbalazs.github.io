@@ -70,7 +70,9 @@ layout: default
         {% comment %}
           Local override of al_folio_core's about layout. Changes: the social links are piped
           through al_email_protect_html so the email icon carries no plain mailto: address, the
-          icons are smaller, and the headings are capitalised.
+          icons are smaller, and the headings are capitalised. The email is not a social icon:
+          it is shown below the icons as "user [at] domain" text that copies the address on click
+          (from _data/contact.yml, rendered by al_email_protect_link: no user@host in the HTML).
         {% endcomment %}
         <style>
           .social .contact-icons {
@@ -89,9 +91,17 @@ layout: default
             height: 2.5rem;
             margin-bottom: 0.3rem;
           }
+          .social .contact-email {
+            font-size: 1rem;
+            margin-top: 0.25rem;
+          }
         </style>
         {% capture social_html %}{% social_links %}{% endcapture %}
         <div class="contact-icons">{{ social_html | al_email_protect_html }}</div>
+        {% if site.data.contact.email %}
+          {% assign contact_email = site.data.contact.email | replace: ' [at] ', '@' %}
+          <div class="contact-email" title="Click to copy">{% al_email_protect_link contact_email %}</div>
+        {% endif %}
 
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
