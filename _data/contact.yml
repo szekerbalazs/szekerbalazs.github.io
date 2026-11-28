@@ -1,0 +1,5 @@
+# Contact address shown on the about page.
+# Stored in [at] form so this public repository never contains it as user@host. _layouts/about.liquid turns it back
+# into an address at build time and renders it with al_email_protect_link (needs protect_email: true in _config.yml):
+# visitors see "szekerb [at] ethz [dot] ch", a click copies the address, and the built HTML has no user@host or mailto:.
+email: szekerb [at] ethz.ch
