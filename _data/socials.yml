@@ -4,6 +4,6 @@
 # email is deliberately not here: it is shown as "szekerb [at] ethz [dot] ch" with click-to-copy, see _data/contact.yml
 linkedin_username: bal%C3%A1zs-szek%C3%A9r-80b647223 # your LinkedIn user name (URL-encoded)
 github_username: szekerbalazs # your GitHub user name
-cv_pdf: /cv/ # CV icon links to the CV page (no public PDF)
+cv_pdf: https://szekerbalazs.github.io/cv/ # CV icon links to the CV page (no public PDF); full address so it is a valid schema.org sameAs entry
 scholar_userid: F82gCKkAAAAJ # your Google Scholar ID
 orcid_id: 0009-0009-0458-5281 # your ORCID ID
